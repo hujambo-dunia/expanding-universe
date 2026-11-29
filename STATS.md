@@ -481,3 +481,4 @@
 | 2026-11-26 | 79 | (biology OR bioinformatics OR genome OR genomic) in:description stars:>250 pushed:>=2026-10-27 |
 | 2026-11-27 | 81 | (biology OR bioinformatics OR genome OR genomic) in:description stars:>250 pushed:>=2026-10-28 |
 | 2026-11-28 | 81 | (biology OR bioinformatics OR genome OR genomic) in:description stars:>250 pushed:>=2026-10-29 |
+| 2026-11-29 | 80 | (biology OR bioinformatics OR genome OR genomic) in:description stars:>250 pushed:>=2026-10-30 |
