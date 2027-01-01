@@ -1,23 +1,23 @@
-## Trending Bioinformatics Repositories (Updated: 2026-12-31)
+## Trending Bioinformatics Repositories (Updated: 2027-01-01)
 
-**Showing 92 projects matching the criteria (250+ stars, recent updates)**
+**Showing 91 projects matching the criteria (250+ stars, recent updates)**
 
-- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** – ⭐ 62238 – Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
-- **[danielecook/Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics)** – ⭐ 4413 – A curated list of awesome Bioinformatics libraries and software.
+- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** – ⭐ 62312 – Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
+- **[danielecook/Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics)** – ⭐ 4412 – A curated list of awesome Bioinformatics libraries and software.
 - **[satijalab/seurat](https://github.com/satijalab/seurat)** – ⭐ 2833 – R toolkit for single cell genomics
-- **[ai4s-research/awesome-ai-for-science](https://github.com/ai4s-research/awesome-ai-for-science)** – ⭐ 2172 – A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific discovery — from physics and chemistry to biology, materials, and beyond.
-- **[hussius/deeplearning-biology](https://github.com/hussius/deeplearning-biology)** – ⭐ 2169 – A list of deep learning implementations in biology
-- **[materialsproject/pymatgen](https://github.com/materialsproject/pymatgen)** – ⭐ 2045 – Python Materials Genomics (pymatgen) is a robust materials analysis code that defines classes for structures and molecules with support for many electronic structure codes. It powers the Materials Project.
-- **[rust-bio/rust-bio](https://github.com/rust-bio/rust-bio)** – ⭐ 1850 – This library provides implementations of many algorithms and data structures that are useful for bioinformatics. All provided implementations are rigorously tested via continuous integration.
-- **[duerrsimon/bioicons](https://github.com/duerrsimon/bioicons)** – ⭐ 1829 – A library of free open source icons for science illustrations in biology and chemistry
-- **[kevinraymond/florilegium](https://github.com/kevinraymond/florilegium)** – ⭐ 1778 – Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.
+- **[ai4s-research/awesome-ai-for-science](https://github.com/ai4s-research/awesome-ai-for-science)** – ⭐ 2174 – A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific discovery — from physics and chemistry to biology, materials, and beyond.
+- **[hussius/deeplearning-biology](https://github.com/hussius/deeplearning-biology)** – ⭐ 2168 – A list of deep learning implementations in biology
+- **[materialsproject/pymatgen](https://github.com/materialsproject/pymatgen)** – ⭐ 2046 – Python Materials Genomics (pymatgen) is a robust materials analysis code that defines classes for structures and molecules with support for many electronic structure codes. It powers the Materials Project.
+- **[rust-bio/rust-bio](https://github.com/rust-bio/rust-bio)** – ⭐ 1849 – This library provides implementations of many algorithms and data structures that are useful for bioinformatics. All provided implementations are rigorously tested via continuous integration.
+- **[duerrsimon/bioicons](https://github.com/duerrsimon/bioicons)** – ⭐ 1831 – A library of free open source icons for science illustrations in biology and chemistry
+- **[kevinraymond/florilegium](https://github.com/kevinraymond/florilegium)** – ⭐ 1779 – Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.
 - **[MultiQC/MultiQC](https://github.com/MultiQC/MultiQC)** – ⭐ 1518 – Aggregate results from bioinformatics analyses across many samples into a single report.
-- **[vgteam/vg](https://github.com/vgteam/vg)** – ⭐ 1358 – tools for working with genome variation graphs
+- **[vgteam/vg](https://github.com/vgteam/vg)** – ⭐ 1359 – tools for working with genome variation graphs
 - **[thieu1995/mealpy](https://github.com/thieu1995/mealpy)** – ⭐ 1308 – A Collection Of The State-of-the-art Metaheuristic Algorithms In Python (Metaheuristic/Optimizer/Nature-inspired/Biology)
 - **[scikit-bio/scikit-bio](https://github.com/scikit-bio/scikit-bio)** – ⭐ 1278 – scikit-bio: a community-driven Python library for bioinformatics, providing versatile data structures, algorithms and educational resources.
-- **[ClawBio/ClawBio](https://github.com/ClawBio/ClawBio)** – ⭐ 1241 – 🦖 ClawBio - The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Open. Free.
+- **[ClawBio/ClawBio](https://github.com/ClawBio/ClawBio)** – ⭐ 1242 – 🦖 ClawBio - The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Open. Free.
 - **[scverse/gget](https://github.com/scverse/gget)** – ⭐ 1218 – 🧬 gget enables efficient querying of genomic reference databases
-- **[sib-swiss/training-collection](https://github.com/sib-swiss/training-collection)** – ⭐ 1165 – Collection of bioinformatics training materials
+- **[sib-swiss/training-collection](https://github.com/sib-swiss/training-collection)** – ⭐ 1166 – Collection of bioinformatics training materials
 - **[cmdcolin/awesome-genome-visualization](https://github.com/cmdcolin/awesome-genome-visualization)** – ⭐ 1119 – A list of interesting genome browser and genome visualization programs
 - **[hail-is/hail](https://github.com/hail-is/hail)** – ⭐ 1086 – Cloud-native genomic dataframes and batch computing
 - **[marbl/CHM13](https://github.com/marbl/CHM13)** – ⭐ 1075 – The complete sequence of a human genome
@@ -25,19 +25,19 @@
 - **[arq5x/bedtools2](https://github.com/arq5x/bedtools2)** – ⭐ 1055 – bedtools - the swiss army knife for genome arithmetic
 - **[tseemann/prokka](https://github.com/tseemann/prokka)** – ⭐ 1007 – :zap: :aquarius: Rapid prokaryotic genome annotation
 - **[biotite-dev/biotite](https://github.com/biotite-dev/biotite)** – ⭐ 995 – A comprehensive library for computational molecular biology
-- **[ablab/spades](https://github.com/ablab/spades)** – ⭐ 980 – SPAdes Genome Assembler
+- **[ablab/spades](https://github.com/ablab/spades)** – ⭐ 981 – SPAdes Genome Assembler
 - **[instadeepai/nucleotide-transformer](https://github.com/instadeepai/nucleotide-transformer)** – ⭐ 955 – Foundation Models for Genomics & Transcriptomics
 - **[tanghaibao/jcvi](https://github.com/tanghaibao/jcvi)** – ⭐ 942 – Python library to facilitate genome assembly, annotation, and comparative genomics
 - **[pysam-developers/pysam](https://github.com/pysam-developers/pysam)** – ⭐ 914 – Pysam is a Python package for reading, manipulating, and writing genomics data such as SAM/BAM/CRAM and VCF/BCF files. It's a lightweight wrapper of the HTSlib API, the same one that powers samtools, bcftools, and tabix.
 - **[eggnogdb/eggnog-mapper](https://github.com/eggnogdb/eggnog-mapper)** – ⭐ 819 – Fast genome-wide functional annotation through orthology assignment
-- **[MartinMahmoud515/snapgene](https://github.com/MartinMahmoud515/snapgene)** – ⭐ 782 – Snapgene; molecular biology cloning and visualization software for Windows desktop; plasmid maps, in-silico cloning and sequence alignment. Research and teaching labs.
+- **[MartinMahmoud515/snapgene](https://github.com/MartinMahmoud515/snapgene)** – ⭐ 792 – Snapgene; molecular biology cloning and visualization software for Windows desktop; plasmid maps, in-silico cloning and sequence alignment. Research and teaching labs.
 - **[igvteam/igv](https://github.com/igvteam/igv)** – ⭐ 780 – Integrative Genomics Viewer. Fast, efficient, scalable visualization tool for genomics data and annotations
-- **[app-sun-97/jalview](https://github.com/app-sun-97/jalview)** – ⭐ 759 – Jalview; multiple sequence alignment editor for the Windows desktop; MSA editing, phylogenetic trees, annotation tracks, and structure viewing. Bioinformatics researchers and educators.
+- **[app-sun-97/jalview](https://github.com/app-sun-97/jalview)** – ⭐ 778 – Jalview; multiple sequence alignment editor for the Windows desktop; MSA editing, phylogenetic trees, annotation tracks, and structure viewing. Bioinformatics researchers and educators.
 - **[igvteam/igv.js](https://github.com/igvteam/igv.js)** – ⭐ 739 – Embeddable genomic visualization component based on the Integrative Genomics Viewer
 - **[zaeleus/noodles](https://github.com/zaeleus/noodles)** – ⭐ 738 – Bioinformatics I/O libraries in Rust
 - **[voutcn/megahit](https://github.com/voutcn/megahit)** – ⭐ 734 – Ultra-fast and memory-efficient (meta-)genome assembler
 - **[ComparativeGenomicsToolkit/cactus](https://github.com/ComparativeGenomicsToolkit/cactus)** – ⭐ 729 – Official home of genome aligner based upon notion of Cactus graphs
-- **[OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs)** – ⭐ 726 – Avogadro libraries provide 3D rendering, visualization, analysis and data processing useful in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.
+- **[OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs)** – ⭐ 727 – Avogadro libraries provide 3D rendering, visualization, analysis and data processing useful in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.
 - **[marbl/canu](https://github.com/marbl/canu)** – ⭐ 707 – A single molecule sequence assembler for genomes large and small.
 - **[oschwengers/bakta](https://github.com/oschwengers/bakta)** – ⭐ 703 – Rapid & standardized annotation of bacterial genomes, MAGs & plasmids
 - **[muellerberndt/cadence](https://github.com/muellerberndt/cadence)** – ⭐ 691 – Cadence Neural Networks: deep real-time settling networks inspired by biology, toward AGI that learns the way brains do. No backprop, no frozen weights, no context window. Memories are stored into a multi-head recall window, then consolidated into synaptic weights.
@@ -47,8 +47,8 @@
 - **[tseemann/snippy](https://github.com/tseemann/snippy)** – ⭐ 609 – :scissors: :zap: Rapid haploid variant calling and core genome alignment
 - **[Ensembl/ensembl-vep](https://github.com/Ensembl/ensembl-vep)** – ⭐ 580 – The Ensembl Variant Effect Predictor predicts the functional effects of genomic variants
 - **[jorvis/biocode](https://github.com/jorvis/biocode)** – ⭐ 579 – Bioinformatics code libraries and scripts
+- **[Garinmckayl/anima](https://github.com/Garinmckayl/anima)** – ⭐ 571 – Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.  https://pledgeswarm.com/p/anima-00f5
 - **[sourmash-bio/sourmash](https://github.com/sourmash-bio/sourmash)** – ⭐ 564 – Quickly search, compare, and analyze genomic and metagenomic data sets.
-- **[Garinmckayl/anima](https://github.com/Garinmckayl/anima)** – ⭐ 550 – Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.  https://pledgeswarm.com/p/anima-00f5
 - **[SciML/Catalyst.jl](https://github.com/SciML/Catalyst.jl)** – ⭐ 540 – Chemical reaction network and systems biology interface for scientific machine learning (SciML). High performance, GPU-parallelized, and O(1) solvers in open source software.
 - **[chrchang/plink-ng](https://github.com/chrchang/plink-ng)** – ⭐ 540 – PLINK is a free, open-source whole genome association analysis toolset, designed to perform a range of basic, large-scale analyses in a computationally efficient manner.  This is a comprehensive update to it.
 - **[zeqianli/tgv](https://github.com/zeqianli/tgv)** – ⭐ 495 – A fast, native, and feature-rich genome browser suite pushing modern features.
@@ -57,8 +57,7 @@
 - **[Gaius-Augustus/BRAKER](https://github.com/Gaius-Augustus/BRAKER)** – ⭐ 470 – BRAKER is a pipeline for fully automated prediction of protein coding gene structures with GeneMark-ES/ET/EP/ETP and AUGUSTUS in novel eukaryotic genomes
 - **[GenerTeam/GENERator](https://github.com/GenerTeam/GENERator)** – ⭐ 469 – GENERator: A Long-Context Generative Genomic Foundation Model
 - **[cov-lineages/pangolin](https://github.com/cov-lineages/pangolin)** – ⭐ 457 – Software package for assigning SARS-CoV-2 genome sequences to global lineages.
-- **[genetics-statistics/GEMMA](https://github.com/genetics-statistics/GEMMA)** – ⭐ 426 – Genome-wide Efficient Mixed Model Association
-- **[Ecogenomics/CheckM](https://github.com/Ecogenomics/CheckM)** – ⭐ 420 – Assess the quality of prokaryotic genomes recovered from isolates, single cells, and metagenomes
+- **[genetics-statistics/GEMMA](https://github.com/genetics-statistics/GEMMA)** – ⭐ 427 – Genome-wide Efficient Mixed Model Association
 - **[Runchuan-BU/BioClaw](https://github.com/Runchuan-BU/BioClaw)** – ⭐ 415 – AI-Powered Bioinformatics Research Assistant. Built on OpenClaw.
 - **[openvax/pyensembl](https://github.com/openvax/pyensembl)** – ⭐ 411 – Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl
 - **[ebi-pf-team/interproscan](https://github.com/ebi-pf-team/interproscan)** – ⭐ 399 – Genome-scale protein function classification
@@ -70,7 +69,7 @@
 - **[BortonWrightonLabs/DRAM](https://github.com/BortonWrightonLabs/DRAM)** – ⭐ 347 – Distilled and Refined Annotation of Metabolism: A tool for the annotation and curation of function for microbial and viral genomes
 - **[bluenote-1577/sylph](https://github.com/bluenote-1577/sylph)** – ⭐ 344 – ultrafast taxonomic profiling and genome querying for metagenomic samples by abundance-corrected minhash.
 - **[genometools/genometools](https://github.com/genometools/genometools)** – ⭐ 343 – GenomeTools genome analysis system.
-- **[brewsci/homebrew-bio](https://github.com/brewsci/homebrew-bio)** – ⭐ 330 – :beer::microscope: Bioinformatics formulae for the Homebrew package manager (macOS and Linux)
+- **[brewsci/homebrew-bio](https://github.com/brewsci/homebrew-bio)** – ⭐ 331 – :beer::microscope: Bioinformatics formulae for the Homebrew package manager (macOS and Linux)
 - **[labgem/PPanGGOLiN](https://github.com/labgem/PPanGGOLiN)** – ⭐ 319 – Build a partitioned pangenome graph from microbial genomes
 - **[aaryansamanta/aaryansamanta.github.io](https://github.com/aaryansamanta/aaryansamanta.github.io)** – ⭐ 318 – Researcher and Founder working in artificial intelligence, computer science, and computational biology
 - **[hartwigmedical/hmftools](https://github.com/hartwigmedical/hmftools)** – ⭐ 317 – Various algorithms for analysing genomics data
@@ -83,7 +82,7 @@
 - **[majssssa/ParaChrSNP](https://github.com/majssssa/ParaChrSNP)** – ⭐ 285 – ParaChrSNP is a fast, containerized Snakemake workflow for chromosome-parallel SNP/INDEL calling and downstream population genomic analyses, with a Web UI, automated reports, publication-ready plots, and bilingual documentation.
 - **[nanoporetech/modkit](https://github.com/nanoporetech/modkit)** – ⭐ 283 – A bioinformatics tool for working with modified bases
 - **[the-omics-os/lobster](https://github.com/the-omics-os/lobster)** – ⭐ 282 – The self-evolving agentic framework for bioinformatics
-- **[logannye/rosalind](https://github.com/logannye/rosalind)** – ⭐ 282 – Reusable genomic evidence for research and analysis tools: exact read evidence, portable datasets, and managed analyzers.
+- **[logannye/rosalind](https://github.com/logannye/rosalind)** – ⭐ 281 – Reusable genomic evidence for research and analysis tools: exact read evidence, portable datasets, and managed analyzers.
 - **[OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp)** – ⭐ 280 – Avogadro is an advanced molecular editor designed for cross-platform use in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.
 - **[ucscGenomeBrowser/kent](https://github.com/ucscGenomeBrowser/kent)** – ⭐ 279 – UCSC Genome Browser source. "beta" is released version / "master" is testing.
 - **[tseemann/shovill](https://github.com/tseemann/shovill)** – ⭐ 277 – ⚡♠️ Assemble bacterial isolate genomes from Illumina paired-end reads
